@@ -287,6 +287,7 @@ const OUTFITS = {
   /* ===== 선선한 간절기 · 12~17°C ===== */
   'mild-work': [
     {
+      image: 'images/mild-work-1.jpg',
       title: '아이보리 트위드 & 카멜',
       mood: '밝은 트위드 재킷으로 얼굴까지 화사해지는 출근복.',
       palette: [['아이보리', '#EFE6D5'], ['카멜', '#BE9668'], ['블랙', '#2B2926'], ['골드', '#B08D4F']],
@@ -300,6 +301,7 @@ const OUTFITS = {
       rain: '트위드 대신 짙은 색 블레이저로, 로퍼는 방수로. 골드 체인은 가벼운 파우치에 넣어 두세요.'
     },
     {
+      image: 'images/mild-work-2.jpg',
       title: '네이비 재킷 & 화이트 셔츠',
       mood: '가장 믿음직한 두 색, 수업이 많은 날의 단정함.',
       palette: [['네이비', '#2B3A52'], ['화이트', '#F6F3EC'], ['그레이', '#8C8C88'], ['버건디', '#7C2A34']],
@@ -316,6 +318,7 @@ const OUTFITS = {
 
   'mild-exhibition': [
     {
+      image: 'images/mild-exhibition-1.jpg',
       title: '더스티 로즈 & 차콜',
       mood: '얼굴 가까이에 로즈를 두어 혈색을 살린 우아한 오후.',
       palette: [['더스티 로즈', '#B98A84'], ['차콜', '#35332F'], ['펄', '#DCD4C5'], ['골드', '#B08D4F']],
@@ -329,6 +332,7 @@ const OUTFITS = {
       rain: '실크 블라우스는 물에 약해요. 같은 로즈 톤 니트로 바꾸고, 힐은 3cm 방수 부츠로.'
     },
     {
+      image: 'images/mild-exhibition-2.jpg',
       title: '크림 & 카키, 미술관의 낮',
       mood: '소재의 결로 격식을 만드는 크림 톤온톤.',
       palette: [['크림', '#F1E9D8'], ['카키 그린', '#6C6E55'], ['브론즈', '#93764C'], ['초콜릿', '#463528']],
@@ -345,6 +349,7 @@ const OUTFITS = {
 
   'mild-cafe': [
     {
+      image: 'images/mild-cafe-1.jpg',
       title: '스트라이프 셔츠 & 데님',
       mood: '소매를 접은 트러커 재킷, 주말 오후의 가벼움.',
       palette: [['네이비 스트라이프', '#2F3E55'], ['미디엄 데님', '#5C6D82'], ['아이보리', '#F2EBDE'], ['코냑', '#8B5A34']],
@@ -358,6 +363,7 @@ const OUTFITS = {
       rain: '트러커 대신 어두운 데님 재킷으로, 스니커즈는 방수로. 토트백은 지퍼가 있는 것이 좋아요.'
     },
     {
+      image: 'images/mild-cafe-2.jpg',
       title: '라벤더 & 그레이, 힘 뺀 센스',
       mood: '롱 가디건과 조거 슬랙스, 오래 앉아 있어도 편한 차림.',
       palette: [['라벤더', '#A79BB5'], ['웜 그레이', '#98948C'], ['아이보리', '#F0E9DD'], ['실버', '#B8B9B4']],
@@ -374,6 +380,7 @@ const OUTFITS = {
 
   'mild-trip': [
     {
+      image: 'images/mild-trip-1.jpg',
       title: '세이지 린넨 & 화이트 데님',
       mood: '가볍게 걸친 린넨 셔츠와 라탄백, 봄 나들이.',
       palette: [['세이지', '#7E8B74'], ['화이트', '#F7F4ED'], ['라이트 데님', '#8DA2B7'], ['탠', '#B98A5A']],
@@ -387,6 +394,7 @@ const OUTFITS = {
       rain: '린넨은 금방 젖어요. 얇은 방수 재킷으로 바꾸고, 라탄백은 지퍼 파우치로 챙기세요.'
     },
     {
+      image: 'images/mild-trip-2.jpg',
       title: '네이비 & 스트라이프, 바닷가 산책',
       mood: '보트 재킷과 스트라이프, 물빛 배경에 어울리는 배색.',
       palette: [['네이비', '#2A3950'], ['브레이크 화이트', '#F4F1E8'], ['스카이', '#9FB6C9'], ['레드', '#A63B33']],
@@ -404,6 +412,7 @@ const OUTFITS = {
   /* ===== 포근한 날 · 18~22°C ===== */
   'warm-work': [
     {
+      image: 'images/warm-work-1.jpg',
       title: '베이지 재킷 & 아이보리 니트',
       mood: '얇은 재킷 한 겹으로 실내 냉방까지 챙기는 날.',
       palette: [['베이지', '#C8B08A'], ['아이보리', '#F3ECDD'], ['브라운', '#5A4331'], ['골드', '#AF8C4E']],
@@ -417,6 +426,7 @@ const OUTFITS = {
       rain: '린넨 재킷 대신 얇은 트렌치로, 로퍼는 방수로 바꾸세요.'
     },
     {
+      image: 'images/warm-work-2.jpg',
       title: '화이트 셔츠 & 네이비 슬랙스',
       mood: '소매를 두 번 접은 셔츠, 가볍고 단정한 하루.',
       palette: [['화이트', '#F7F4EC'], ['네이비', '#2D3B53'], ['라이트 그레이', '#A9A9A4'], ['탠', '#B98757']],
@@ -433,6 +443,7 @@ const OUTFITS = {
 
   'warm-exhibition': [
     {
+      image: 'images/warm-exhibition-1.jpg',
       title: '세이지 & 아이보리 실크',
       mood: '미술관 벽과 잘 어울리는 차분한 그린.',
       palette: [['세이지', '#7F8B72'], ['아이보리', '#F1EADA'], ['토프', '#6E6153'], ['골드', '#B08D4F']],
@@ -446,6 +457,7 @@ const OUTFITS = {
       rain: '린넨 재킷과 아이보리 뮬은 비에 부담스러워요. 같은 세이지 톤의 얇은 재킷, 방수 로퍼로 바꾸세요.'
     },
     {
+      image: 'images/warm-exhibition-2.jpg',
       title: '블랙 원피스 & 샴페인 스카프',
       mood: '한 벌로 완성되는 검정, 스카프 하나로 얼굴을 밝히는 법.',
       palette: [['블랙', '#2A2825'], ['샴페인', '#E4D5B8'], ['골드', '#B08D4F'], ['다크 그레이', '#4A4845']],
@@ -461,6 +473,7 @@ const OUTFITS = {
 
   'warm-cafe': [
     {
+      image: 'images/warm-cafe-1.jpg',
       title: '스트라이프 & 크림, 주말 카페',
       mood: '니트 베스트로 팔뚝을 가리면서 시원해 보이는 코디.',
       palette: [['브레이크 화이트', '#F5F1E7'], ['네이비 스트라이프', '#33425A'], ['카멜', '#BC9264'], ['세이지', '#7D8A73']],
@@ -474,6 +487,7 @@ const OUTFITS = {
       rain: '크림 팬츠는 젖으면 눈에 띄어요. 같은 톤의 그레이 팬츠로, 스니커즈는 방수로.'
     },
     {
+      image: 'images/warm-cafe-2.jpg',
       title: '데님 셔츠 & 화이트 티',
       mood: '단추를 다 풀어 걸치는 데님 셔츠, 꾸안꾸의 정석.',
       palette: [['미디엄 데님', '#5D6E84'], ['화이트', '#F7F4EC'], ['코냑', '#8B5A34'], ['버건디', '#7A2C35']],
@@ -490,6 +504,7 @@ const OUTFITS = {
 
   'warm-trip': [
     {
+      image: 'images/warm-trip-1.jpg',
       title: '아이보리 원피스 & 라탄',
       mood: '허리 끈 하나로 실루엣이 잡히는 린넨 원피스.',
       palette: [['아이보리', '#F2EBDB'], ['라탄', '#C4A276'], ['세이지', '#7E8B74'], ['테라코타', '#B26244']],
@@ -502,6 +517,7 @@ const OUTFITS = {
       rain: '린넨 원피스는 비에 무거워져요. 같은 아이보리 톤의 팬츠 코디로 바꾸고, 샌들 대신 방수 스니커즈를 신으세요.'
     },
     {
+      image: 'images/warm-trip-2.jpg',
       title: '네이비 & 화이트, 사진 잘 받는 하루',
       mood: '어떤 배경에서도 얼굴이 살아나는 배색.',
       palette: [['네이비', '#2B3A52'], ['화이트', '#F6F3EB'], ['스카이', '#A2B8C9'], ['레드 포인트', '#A83C31']],
@@ -519,6 +535,7 @@ const OUTFITS = {
   /* ===== 더운 여름 · 23°C 이상 ===== */
   'hot-work': [
     {
+      image: 'images/hot-work-1.jpg',
       title: '아이스 블루 셔츠 & 네이비',
       mood: '반소매 셔츠와 쿨링 슬랙스, 시원한 단정함.',
       palette: [['아이스 블루', '#B9C9D6'], ['네이비', '#2C3B53'], ['화이트', '#F7F5EF'], ['샌드', '#C9B393']],
@@ -532,6 +549,7 @@ const OUTFITS = {
       rain: '반소매 셔츠 위에 얇은 방수 재킷을 더하고, 샌들 대신 방수 스니커즈로 바꾸세요.'
     },
     {
+      image: 'images/hot-work-2.jpg',
       title: '화이트 & 베이지, 시원한 단정함',
       mood: '흰색 온 흰색, 소재 결로 만드는 여름의 격식.',
       palette: [['화이트', '#F8F5EE'], ['베이지', '#D2BD9D'], ['토프', '#6F6153'], ['골드', '#B08D4F']],
@@ -548,6 +566,7 @@ const OUTFITS = {
 
   'hot-exhibition': [
     {
+      image: 'images/hot-exhibition-1.jpg',
       title: '샌드 린넨 원피스 & 골드',
       mood: '주름이 자연스러운 린넨, 여름 전시장의 여유.',
       palette: [['샌드', '#D3BE9E'], ['올리브', '#6C6E52'], ['화이트', '#F7F3E9'], ['골드', '#B08D4F']],
@@ -560,6 +579,7 @@ const OUTFITS = {
       rain: '린넨 원피스는 비에 무거워요. 같은 샌드 톤의 팬츠 코디로 바꾸고, 샌들 대신 방수 플랫을 신으세요.'
     },
     {
+      image: 'images/hot-exhibition-2.jpg',
       title: '아이보리 투피스 & 펄',
       mood: '반소매 니트와 A라인 스커트, 밝고 단정한 두 벌.',
       palette: [['아이보리', '#F4EDDD'], ['펄 그레이', '#C9C5BC'], ['차콜', '#3A3833'], ['골드', '#B08D4F']],
@@ -576,6 +596,7 @@ const OUTFITS = {
 
   'hot-cafe': [
     {
+      image: 'images/hot-cafe-1.jpg',
       title: '데님 셔츠 & 화이트, 시원한 오후',
       mood: '팔을 걷은 데님 셔츠, 가장 편한 여름 산책.',
       palette: [['라이트 데님', '#93A7BB'], ['화이트', '#F8F5ED'], ['스톤', '#C6BEAF'], ['코랄', '#C2745C']],
@@ -589,6 +610,7 @@ const OUTFITS = {
       rain: '데님 셔츠 대신 어두운 데님 재킷으로, 스니커즈는 방수로 바꾸세요.'
     },
     {
+      image: 'images/hot-cafe-2.jpg',
       title: '세이지 & 크림',
       mood: '시원한 색 두 가지로 완성하는 여름 카페 차림.',
       palette: [['세이지', '#7E8B72'], ['크림', '#F4EEE0'], ['샌드', '#CDB796'], ['실버', '#B9BAB4']],
@@ -605,6 +627,7 @@ const OUTFITS = {
 
   'hot-trip': [
     {
+      image: 'images/hot-trip-1.jpg',
       title: '화이트 원피스 & 라탄, 여름 나들이',
       mood: '햇빛을 막아 주는 얇은 셔츠 한 겹, 사진은 더 밝게.',
       palette: [['화이트', '#F8F5EE'], ['라탄', '#C6A47A'], ['스카이', '#A3B9CA'], ['레몬 포인트', '#D6B94E']],
@@ -617,6 +640,7 @@ const OUTFITS = {
       rain: '원피스 대신 화이트 팬츠에 얇은 방수 재킷으로, 샌들 대신 방수 스니커즈를 신으세요.'
     },
     {
+      image: 'images/hot-trip-2.jpg',
       title: '네이비 & 화이트, 여행의 기본',
       mood: '가장 사진이 잘 나오는 두 색, 가벼운 여행 차림.',
       palette: [['네이비', '#29384F'], ['화이트', '#F7F4EC'], ['스카이', '#A5BBCC'], ['코랄', '#C2745C']],
