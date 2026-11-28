@@ -29,7 +29,7 @@ const ICONS = {
 };
 
 /* ------------------------- 40 코디 -------------------------
-   items: [ [항목명, 구성], ... ] / palette: [ [한국어 컬러명, HEX], ... ]
+   image: 룩북 사진 경로(있을 때만 결과 카드에 표시) · items / palette
    ---------------------------------------------------------- */
 
 const OUTFITS = {
@@ -37,6 +37,7 @@ const OUTFITS = {
   /* ===== 한겨울 추위 · 4°C 이하 ===== */
   'freezing-work': [
     {
+      image: 'images/freezing-work-1.jpg',
       title: '에스프레소 톤온톤',
       mood: '검정 대신 따뜻한 갈색 한 줄기로, 단정함과 온기를 함께.',
       palette: [['에스프레소', '#4B3327'], ['웜 카멜', '#B98A5A'], ['크림 아이보리', '#F1E7D6'], ['골드 포인트', '#B08D4F']],
@@ -50,6 +51,7 @@ const OUTFITS = {
       rain: '눈·비에는 스웨이드 대신 방수 가죽 부츠로, 코트는 발목 길이로 줄이세요. 우산은 어두운 색이 옷에 잘 어울립니다.'
     },
     {
+      image: 'images/freezing-work-2.jpg',
       title: '그레이 & 네이비 클래식',
       mood: '회색 코트와 네이비 팬츠, 가장 안정적인 겨울 출근복.',
       palette: [['미드 그레이', '#8A8D8F'], ['네이비', '#2C3A52'], ['아이보리', '#F0EBE3'], ['실버', '#B6B8B6']],
@@ -66,6 +68,7 @@ const OUTFITS = {
 
   'freezing-exhibition': [
     {
+      image: 'images/freezing-exhibition-1.jpg',
       title: '버건디 & 차콜, 전시장의 밤',
       mood: '짙은 와인빛 니트 하나로 은은하게 빛나는 겨울 저녁.',
       palette: [['버건디', '#6E2639'], ['차콜', '#33322F'], ['샴페인', '#E3D3B4'], ['골드', '#B08D4F']],
@@ -79,6 +82,7 @@ const OUTFITS = {
       rain: '비·눈에는 스커트 대신 같은 톤의 슬랙스로, 힐 대신 3cm 앵클 부츠로 바꾸세요. 클러치는 어깨에 거는 백으로.'
     },
     {
+      image: 'images/freezing-exhibition-2.jpg',
       title: '캐멀 & 아이보리, 우아한 낮',
       mood: '벨트로 허리를 잡은 캐멀 코트, 낮 전시에 어울리는 격식.',
       palette: [['캐멀', '#C09668'], ['아이보리', '#F3EADB'], ['초콜릿', '#4A362A'], ['브론즈', '#9C7A4E']],
@@ -95,6 +99,7 @@ const OUTFITS = {
 
   'freezing-cafe': [
     {
+      image: 'images/freezing-cafe-1.jpg',
       title: '그레이 니트 & 기모 데님',
       mood: '어깨가 편한 재킷과 기모 데님, 동네 산책의 온기.',
       palette: [['웜 그레이', '#9A968E'], ['미디엄 데님', '#5B6B82'], ['아이보리', '#EFE8DC'], ['코냑', '#8B5A34']],
@@ -108,6 +113,7 @@ const OUTFITS = {
       rain: '기모 데님 대신 어두운 인디고 데님으로, 스웨이드 부츠 대신 방수 가죽 부츠로. 크로스백은 몸 앞으로 돌려 두세요.'
     },
     {
+      image: 'images/freezing-cafe-2.jpg',
       title: '코코아 톤온톤',
       mood: '코코아색 패딩과 밀크티 스커트, 따뜻한 카페 거리.',
       palette: [['코코아', '#6B5140'], ['밀크티', '#C9B79F'], ['오트밀', '#E8DECB'], ['앤티크 골드', '#A98A55']],
@@ -124,6 +130,7 @@ const OUTFITS = {
 
   'freezing-trip': [
     {
+      image: 'images/freezing-trip-1.jpg',
       title: '아이보리 패딩, 설경 앞에서',
       mood: '짧은 기장의 아이보리 패딩으로 다리 라인을 살린 겨울 나들이.',
       palette: [['아이보리', '#F2EAD9'], ['카키', '#6E6A55'], ['브라운', '#5A3F2D'], ['레드 포인트', '#A33A2F']],
@@ -137,6 +144,7 @@ const OUTFITS = {
       rain: '눈길에는 밑창 접지력이 좋은 방수 부츠를, 코듀로이 대신 방수 팬츠를. 밝은 패딩에는 어두운 우산을 드세요.'
     },
     {
+      image: 'images/freezing-trip-2.jpg',
       title: '네이비 다운 & 부츠컷 데님',
       mood: '가볍고 따뜻한 롱 다운, 오래 걸어도 편한 여행 코디.',
       palette: [['네이비', '#29384F'], ['인디고 데님', '#3F5470'], ['그레이', '#8F8F8C'], ['머스터드', '#C79A3C']],
@@ -154,6 +162,7 @@ const OUTFITS = {
   /* ===== 쌀쌀한 날씨 · 5~11°C ===== */
   'chilly-work': [
     {
+      image: 'images/chilly-work-1.jpg',
       title: '글렌 체크의 단정함',
       mood: '잔무늬 체크 재킷 하나로 정돈되는 아침.',
       palette: [['글렌 체크', '#7E7C77'], ['화이트', '#F4F1EA'], ['차콜', '#34322F'], ['버건디 포인트', '#7B2B36']],
@@ -167,6 +176,7 @@ const OUTFITS = {
       rain: '체크 재킷 대신 짙은 그레이 트렌치로, 로퍼 대신 방수 더비 슈즈로 바꾸세요.'
     },
     {
+      image: 'images/chilly-work-2.jpg',
       title: '베이지 트렌치 & 스트라이프',
       mood: '벨트 하나로 완성되는, 가장 신뢰하는 봄가을 출근복.',
       palette: [['베이지', '#C9B391'], ['네이비 스트라이프', '#2F3D52'], ['아이보리', '#F1EAE0'], ['토프', '#6E6154']],
@@ -183,6 +193,7 @@ const OUTFITS = {
 
   'chilly-exhibition': [
     {
+      image: 'images/chilly-exhibition-1.jpg',
       title: '모스 그린 & 실크',
       mood: '차분한 그린 위에 샴페인 실크 한 겹, 전시장의 격식.',
       palette: [['모스 그린', '#5B6650'], ['실크 샴페인', '#E7D8BE'], ['블랙', '#2A2825'], ['골드', '#B08D4F']],
@@ -196,6 +207,7 @@ const OUTFITS = {
       rain: '트위드는 젖으면 모양이 남아요. 같은 색 톤의 울 재킷으로 바꾸고, 힐은 3cm로 낮추세요.'
     },
     {
+      image: 'images/chilly-exhibition-2.jpg',
       title: '카멜 & 플리츠, 미술관 오후',
       mood: '잔잔한 주름이 움직일 때마다 빛을 받는 코디.',
       palette: [['카멜', '#BD9264'], ['아이보리', '#F2E9DA'], ['브라운', '#4E382A'], ['펄', '#D9D2C4']],
@@ -212,6 +224,7 @@ const OUTFITS = {
 
   'chilly-cafe': [
     {
+      image: 'images/chilly-cafe-1.jpg',
       title: '오트밀 니트 & 라이트 데님',
       mood: '코듀로이 셔츠 재킷 걸치기만 해도 결이 생기는 코디.',
       palette: [['오트밀', '#E6DAC4'], ['라이트 데님', '#8FA3B8'], ['토프', '#7A6A58'], ['오렌지 포인트', '#C2703A']],
@@ -225,6 +238,7 @@ const OUTFITS = {
       rain: '코듀로이 대신 어두운 데님 재킷으로, 스니커즈 대신 방수 스니커즈로 바꾸세요.'
     },
     {
+      image: 'images/chilly-cafe-2.jpg',
       title: '차콜 셔츠 재킷 & 카멜 코듀로이',
       mood: '소매를 한 번 접어 손목을 보여 주는 여유.',
       palette: [['차콜', '#3A3835'], ['크림', '#F4EEE1'], ['카멜', '#B78F5F'], ['실버', '#B9BAB6']],
@@ -241,6 +255,7 @@ const OUTFITS = {
 
   'chilly-trip': [
     {
+      image: 'images/chilly-trip-1.jpg',
       title: '카키 필드 재킷, 가을 산책',
       mood: '허리 끈으로 실루엣을 잡은 실용적인 나들이.',
       palette: [['카키', '#6F6B52'], ['아이보리', '#F1E9D9'], ['러스트', '#9C5232'], ['브라운', '#5B4231']],
@@ -254,6 +269,7 @@ const OUTFITS = {
       rain: '필드 재킷은 비에 강해 좋은 선택이에요. 코듀로이 대신 방수 팬츠, 워킹화는 방수로 바꾸세요.'
     },
     {
+      image: 'images/chilly-trip-2.jpg',
       title: '데님 온 데님, 여행의 편안함',
       mood: '위는 진하게 아래는 연하게, 부담 없는 데님 코디.',
       palette: [['인디고', '#3C4E68'], ['라이트 데님', '#93A6BA'], ['크림', '#F0E8DA'], ['레드', '#A83B30']],
@@ -887,6 +903,7 @@ function showResult() {
   const result = $('screen-result');
   result.hidden = false;
   renderResult();
+  preloadCombo();
 
   window.scrollTo({ top: 0, behavior: 'auto' });
   result.focus({ preventScroll: true });
@@ -894,6 +911,33 @@ function showResult() {
 
 function maybeShowResult() {
   if (state.band && state.occasion) showResult();
+}
+
+function renderLookbook(outfit, occ) {
+  const box = $('lookbook');
+  const img = $('lookbook-img');
+
+  if (outfit.image) {
+    if (img.getAttribute('src') !== outfit.image) img.setAttribute('src', outfit.image);
+    img.alt = outfit.title + ' 착장 예시 — ' + occ.label + ' 코디';
+    box.hidden = false;
+    if (img.complete && img.naturalWidth > 0) img.classList.add('is-ready');
+  } else {
+    box.hidden = true;
+    img.classList.remove('is-ready');
+    img.removeAttribute('src');
+    img.alt = '';
+  }
+}
+
+/* 같은 조건의 다른 코디 사진을 미리 받아 두어 넘길 때 비지 않게 */
+function preloadCombo() {
+  const list = OUTFITS[state.band + '-' + state.occasion] || [];
+  list.forEach((o) => {
+    if (!o.image) return;
+    const im = new Image();
+    im.src = o.image;
+  });
 }
 
 function renderResult() {
@@ -911,6 +955,8 @@ function renderResult() {
 
   $('result-title').textContent = outfit.title;
   $('result-mood').textContent = outfit.mood;
+
+  renderLookbook(outfit, occ);
 
   const palette = $('palette');
   palette.innerHTML = '';
@@ -1085,6 +1131,10 @@ async function copyShare() {
 /* ------------------------- 이벤트 연결 ------------------------- */
 
 function bind() {
+  $('lookbook-img').addEventListener('load', (e) => {
+    e.target.classList.add('is-ready');
+  });
+
   $('weather-btn').addEventListener('click', loadWeatherByLocation);
   $('weather-fallback').addEventListener('click', loadWeatherDaegu);
 
