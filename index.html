@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F5F1E8">
+<title>오늘 뭐 입지? — 4050 데일리 코디</title>
+<meta name="description" content="오늘 기온과 일정만 고르면 4050에게 어울리는 코디와 컬러 배색을 골라 드리는 데일리 코디 웹앱.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- ─────────── 화면 1 · 조건 고르기 ─────────── -->
+  <main id="screen-home" class="screen" aria-label="오늘의 조건 고르기" tabindex="-1">
+    <header class="masthead">
+      <p class="eyebrow">DAILY COORDI · FOR 4050</p>
+      <h1 class="wordmark">오늘 뭐 입지?</h1>
+      <p class="tagline">기온과 일정만 고르면,<br>오늘 입을 옷과 색을 골라 드려요.</p>
+    </header>
+
+    <section class="weather-auto" aria-labelledby="weather-title">
+      <h2 id="weather-title" class="visually-hidden">현재 날씨 불러오기</h2>
+      <button id="weather-btn" class="btn-weather" type="button">
+        <span class="weather-icon" aria-hidden="true">☀</span>
+        <span>현재 날씨 자동 불러오기</span>
+      </button>
+      <p id="weather-status" class="weather-status" role="status" aria-live="polite">
+        위치를 허용하면 오늘 기온을 바로 골라 드려요.
+      </p>
+      <button id="weather-fallback" class="link-btn" type="button" hidden>대구 날씨로 불러오기</button>
+    </section>
+
+    <section class="step" aria-labelledby="step-temp-title">
+      <div class="step-head">
+        <span class="step-num" aria-hidden="true">01</span>
+        <div>
+          <h2 id="step-temp-title">오늘 기온</h2>
+          <p class="step-hint">지금 가장 가까운 구간을 골라 주세요</p>
+        </div>
+      </div>
+      <div id="temp-list" class="option-list" role="group" aria-label="오늘 기온 구간"></div>
+    </section>
+
+    <section class="step" aria-labelledby="step-occasion-title">
+      <div class="step-head">
+        <span class="step-num" aria-hidden="true">02</span>
+        <div>
+          <h2 id="step-occasion-title">오늘 일정</h2>
+          <p class="step-hint">어디로 가는 날인가요?</p>
+        </div>
+      </div>
+      <div id="occasion-list" class="option-list" role="group" aria-label="오늘 일정"></div>
+    </section>
+
+    <section class="rain-row" aria-labelledby="rain-title">
+      <h2 id="rain-title" class="visually-hidden">비 또는 눈</h2>
+      <label class="switch">
+        <input type="checkbox" id="rain-toggle">
+        <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+        <span class="switch-text">
+          <strong>비 · 눈이 와요</strong>
+          <span>방수 · 레인부츠 · 우산 팁을 더해 드려요</span>
+        </span>
+      </label>
+    </section>
+
+    <p class="home-foot">날씨 5구간 × 일정 4가지, 모두 40가지 코디를 담았어요.</p>
+  </main>
+
+  <!-- ─────────── 화면 2 · 추천 코디 ─────────── -->
+  <main id="screen-result" class="screen" aria-label="추천 코디" tabindex="-1" hidden>
+    <div class="result-top">
+      <button id="back-btn" class="back-btn" type="button">
+        <span aria-hidden="true">←</span> 조건 바꾸기
+      </button>
+      <p id="result-eyebrow" class="eyebrow result-eyebrow"></p>
+    </div>
+
+    <article class="coordi-card" id="coordi-card" aria-labelledby="result-title">
+      <div class="card-head">
+        <p id="result-kicker" class="card-kicker"></p>
+        <h2 id="result-title"></h2>
+        <p id="result-mood" class="mood"></p>
+      </div>
+
+      <div class="palette-block">
+        <h3 class="block-title">오늘의 컬러</h3>
+        <ul id="palette" class="palette"></ul>
+      </div>
+
+      <dl id="items" class="items"></dl>
+
+      <div class="point-box">
+        <h3>컬러 &amp; 스타일링 포인트</h3>
+        <p id="point"></p>
+      </div>
+
+      <div id="rain-box" class="rain-box" hidden>
+        <h3>비 · 눈 오는 날 준비</h3>
+        <p id="rain-tip"></p>
+      </div>
+
+      <div class="card-foot">
+        <span id="dots" class="dots" aria-hidden="true"></span>
+        <span id="dots-label" class="dots-label"></span>
+      </div>
+    </article>
+
+    <div class="result-rain">
+      <button id="rain-chip" class="rain-chip" type="button" aria-pressed="false">
+        <span aria-hidden="true">☂</span> 비·눈 오는 날 팁
+      </button>
+    </div>
+
+    <div class="actions">
+      <button id="next-btn" class="btn btn-outline" type="button">다른 코디 보기</button>
+      <button id="copy-btn" class="btn btn-solid" type="button">공유 문구 복사</button>
+      <button id="restart-btn" class="btn-text" type="button">처음부터 다시 고르기</button>
+    </div>
+  </main>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
