@@ -481,7 +481,7 @@ body::before {
 
 .card-head { padding-bottom: 18px; border-bottom: 1px solid var(--line-soft); }
 
-/* 룩북 사진 — 카드 상단을 가득 채우는 3:4 컷 */
+/* 룩북 사진 — 카드 상단을 가득 채우는 2:3 세로 컷 */
 .lookbook {
   margin: -25px -21px 20px;
   border-radius: 19px 19px 0 0;
@@ -495,7 +495,7 @@ body::before {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 2 / 3;
   object-fit: cover;
   object-position: center center;
   opacity: 0;
